@@ -1,0 +1,15 @@
+.env
+*.env
+!.env.example
+*.session
+*.session-journal
+credentials*.txt
+chats_of_*.txt
+*.db
+*.db-*
+*.sqlite
+*.log
+__pycache__/
+.pytest_cache/
+.venv/
+venv/
